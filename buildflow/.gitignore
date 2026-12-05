@@ -1,0 +1,38 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+
+# Dependencies & Build artifacts
+node_modules/
+dist/
+build/
+.next/
+out/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Testing & Coverage
+coverage/
+.pytest_cache/
+.coverage
+
+# Infrastructure
+.terraform/
+*.tfstate
+*.tfstate.*
+
